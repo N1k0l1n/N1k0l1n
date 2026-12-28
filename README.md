@@ -31,21 +31,6 @@
   <img src="https://skillicons.dev/icons?i=aws,docker,linux,git,react,nextjs,ts,js,cs,dotnet,python,fastapi,postgres,mysql,firebase" />
 </p>
 
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=n1k0l1n&bg_color=0d1117&color=58a6ff&line=58a6ff&point=1f6feb&area=true&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=n1k0l1n&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=n1k0l1n&layout=compact&theme=tokyonight" />
-</p>
 
 ---
 
